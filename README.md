@@ -16,8 +16,8 @@ Also... PLAY **OVERLOAD!** IN YOUR BROWSER ON [the game itch page](https://kenzi
 
 ## Developers
 
-- [KenzieJv2](https://itch.io/profile/kenziejv2).
-- [A2_do](https://itch.io/profile/a2-do)
+- KenzieJv2 - [itch](https://itch.io/profile/kenziejv2)
+- A2_do - [itch](https://itch.io/profile/a2-do) - [github](https://github.com/A1a2do)
 
 ## Audio Credits
 
