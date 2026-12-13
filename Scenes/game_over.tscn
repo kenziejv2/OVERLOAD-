@@ -1,0 +1,137 @@
+[gd_scene format=3 uid="uid://cahs0mxbej02j"]
+
+[ext_resource type="Script" uid="uid://2crr0rmswbrn" path="res://Scripts/game_over.gd" id="1_ojehl"]
+[ext_resource type="AudioStream" uid="uid://bxv2ohfb4dw2q" path="res://Assets/aceeldon-click-button-578399.mp3" id="2_8fo1c"]
+[ext_resource type="AudioStream" uid="uid://bajeoxbyce85h" path="res://Assets/alphix-game-over-417465.mp3" id="3_ek8ke"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ph7le"]
+bg_color = Color(0.09040802, 0.12648952, 0.24985605, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.1677531, 0.19317693, 0.28466552, 1)
+corner_radius_top_left = 12
+corner_radius_top_right = 12
+corner_radius_bottom_right = 12
+corner_radius_bottom_left = 12
+expand_margin_left = 28.0
+expand_margin_top = 28.0
+expand_margin_right = 28.0
+expand_margin_bottom = 28.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ojehl"]
+bg_color = Color(1, 0.27058825, 0.27058825, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_14u15"]
+bg_color = Color(1, 0.27058825, 0.27058825, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ek8ke"]
+bg_color = Color(0.11307999, 0.18181583, 0.27511036, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.7226287, 0.83061373, 1)
+border_blend = true
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8fo1c"]
+bg_color = Color(0.11372549, 0.18039216, 0.27450982, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0, 0.72156864, 0.83137256, 1)
+
+[node name="GameOver" type="Control" unique_id=394240313]
+layout_mode = 3
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ojehl")
+
+[node name="BG" type="ColorRect" parent="." unique_id=779801088]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1e-05, 1e-05)
+mouse_filter = 2
+color = Color(0.043137256, 0.078431375, 0.12941177, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=2023415757]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Panel" type="Panel" parent="CenterContainer" unique_id=1756081315]
+custom_minimum_size = Vector2(500, 380)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ph7le")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/Panel" unique_id=1161504443]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 18
+alignment = 1
+
+[node name="Title" type="Label" parent="CenterContainer/Panel/VBoxContainer" unique_id=1839831525]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.89566, 0.15404236, 0.1771397, 1)
+theme_override_font_sizes/font_size = 38
+text = "REACTOR FAILURE"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Message" type="Label" parent="CenterContainer/Panel/VBoxContainer" unique_id=815632024]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.68452686, 0.7613245, 0.83089954, 1)
+theme_override_font_sizes/font_size = 18
+text = "CONTAINMENT EXPLODED"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Time" type="Label" parent="CenterContainer/Panel/VBoxContainer" unique_id=1884978022]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.37139836, 0.85764384, 0.9739986, 1)
+theme_override_font_sizes/font_size = 28
+text = "Time Survived: 00:00"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RetryButton" type="Button" parent="CenterContainer/Panel/VBoxContainer" unique_id=145688872]
+custom_minimum_size = Vector2(220, 48)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_ojehl")
+theme_override_styles/hover = SubResource("StyleBoxFlat_14u15")
+text = "TRY AGAIN"
+
+[node name="MenuButton" type="Button" parent="CenterContainer/Panel/VBoxContainer" unique_id=1592241161]
+custom_minimum_size = Vector2(220, 48)
+layout_mode = 2
+theme_override_styles/normal = SubResource("StyleBoxFlat_ek8ke")
+theme_override_styles/hover = SubResource("StyleBoxFlat_8fo1c")
+text = "MENU"
+
+[node name="ButtonSFX" type="AudioStreamPlayer" parent="." unique_id=1755337710]
+stream = ExtResource("2_8fo1c")
+volume_db = -8.0
+
+[node name="GameOverSFX" type="AudioStreamPlayer2D" parent="." unique_id=899527952]
+position = Vector2(-8, 29)
+stream = ExtResource("3_ek8ke")
+volume_db = -2.0
+autoplay = true

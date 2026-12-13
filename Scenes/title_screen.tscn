@@ -1,0 +1,114 @@
+[gd_scene format=3 uid="uid://bu2iaiphsf6vp"]
+
+[ext_resource type="Script" uid="uid://cpsorxikvp7jm" path="res://Scripts/title_screen.gd" id="1_klylv"]
+[ext_resource type="AudioStream" uid="uid://bxv2ohfb4dw2q" path="res://Assets/aceeldon-click-button-578399.mp3" id="2_p3fck"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ph7le"]
+bg_color = Color(0.07899939, 0.1312719, 0.21599743, 1)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.17377585, 0.23679405, 0.31379986, 1)
+
+[node name="Title Screen" type="Control" unique_id=1977754516]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_klylv")
+
+[node name="BG" type="ColorRect" parent="." unique_id=1322177888]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.0011616, 1.0042866)
+mouse_filter = 2
+color = Color(0.038942993, 0.07691423, 0.1469113, 1)
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=1135365250]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.99948347, 1)
+
+[node name="Panel" type="Panel" parent="CenterContainer" unique_id=65919419]
+custom_minimum_size = Vector2(520, 480)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ph7le")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CenterContainer/Panel" unique_id=593729360]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(1.0032401, 0.98676544)
+theme_override_constants/separation = 20
+alignment = 1
+
+[node name="LittleHeading" type="Label" parent="CenterContainer/Panel/VBoxContainer" unique_id=2102357837]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.1254902, 0.8745098, 1, 1)
+theme_override_font_sizes/font_size = 12
+text = "REACTOR MANAGEMENT SYSTEM"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Title" type="Label" parent="CenterContainer/Panel/VBoxContainer" unique_id=1813500235]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.28324902, 0.8710479, 0.95819134, 1)
+theme_override_font_sizes/font_size = 56
+text = "OVERLOAD!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Subs" type="Label" parent="CenterContainer/Panel/VBoxContainer" unique_id=1092641617]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.91988474, 0.3728996, 0.31148186, 1)
+theme_override_font_sizes/font_size = 20
+text = "Cranked to 11"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Desc" type="Label" parent="CenterContainer/Panel/VBoxContainer" unique_id=1352139477]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 14
+text = "How long can you stabilize the reactor's maximum limit??"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StartButton" type="Button" parent="CenterContainer/Panel/VBoxContainer" unique_id=310392818]
+custom_minimum_size = Vector2(250, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "START
+"
+
+[node name="GuideButton" type="Button" parent="CenterContainer/Panel/VBoxContainer" unique_id=1342631194]
+custom_minimum_size = Vector2(250, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "HOW TO PLAY"
+
+[node name="QuitButton" type="Button" parent="CenterContainer/Panel/VBoxContainer" unique_id=279106738]
+custom_minimum_size = Vector2(250, 50)
+layout_mode = 2
+theme_override_font_sizes/font_size = 18
+text = "QUIT
+
+"
+
+[node name="ButtonSFX" type="AudioStreamPlayer" parent="." unique_id=967273595]
+stream = ExtResource("2_p3fck")
+volume_db = -8.0

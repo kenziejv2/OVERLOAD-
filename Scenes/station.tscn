@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://c4b5h74levtf7"]
+
+[ext_resource type="Script" uid="uid://dhtgqoc1cfpg6" path="res://Scripts/stations.gd" id="1_807qb"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ph7le"]
+radius = 40.0
+
+[node name="Station" type="Area2D" unique_id=1805415047 groups=["interactable"]]
+collision_layer = 2
+script = ExtResource("1_807qb")
+
+[node name="Polygon2D" type="Polygon2D" parent="." unique_id=1061981251]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1093061480]
+shape = SubResource("CircleShape2D_ph7le")

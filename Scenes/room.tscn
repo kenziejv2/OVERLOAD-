@@ -1,0 +1,48 @@
+[gd_scene format=3 uid="uid://sgh86f5mc2tf"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ph7le"]
+size = Vector2(1305, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_rmv6o"]
+size = Vector2(1305, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mbine"]
+size = Vector2(19, 740)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lsht4"]
+size = Vector2(19, 740)
+
+[node name="Room" type="Node2D" unique_id=924706259]
+
+[node name="Floor" type="Polygon2D" parent="." unique_id=1032092054]
+position = Vector2(1761.3927, 550.2083)
+scale = Vector2(11.361114, 9.687499)
+color = Color(0.109398685, 0.17094982, 0.2931798, 1)
+polygon = PackedVector2Array(-169.70134, -63.64524, -170.19702, 27.020067, -170.19702, 27.020067, -28.19915, 27.796415, -25.70713, -62.191307)
+uv = PackedVector2Array(-170.00034, -63.333332, -170.00034, 27.333336, -170.00034, 27.333336, -28.000336, 27.333336, -26.000336, -62.666664)
+
+[node name="WallTop" type="StaticBody2D" parent="." unique_id=875940022]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallTop" unique_id=1596562475]
+position = Vector2(642.5, 0)
+shape = SubResource("RectangleShape2D_ph7le")
+
+[node name="WallBottom" type="StaticBody2D" parent="." unique_id=300821022]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallBottom" unique_id=1652952407]
+position = Vector2(643, 719)
+shape = SubResource("RectangleShape2D_rmv6o")
+
+[node name="WallLeft" type="StaticBody2D" parent="." unique_id=1660651393]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallLeft" unique_id=436230260]
+position = Vector2(-4.5, 359)
+scale = Vector2(1.0064654, 1)
+shape = SubResource("RectangleShape2D_mbine")
+
+[node name="WallRight" type="StaticBody2D" parent="." unique_id=1116648560]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WallRight" unique_id=1043501755]
+position = Vector2(1284, 359)
+scale = Vector2(1.0064654, 1)
+shape = SubResource("RectangleShape2D_lsht4")

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://dnbm2ckkc8im1"]
+
+[ext_resource type="Script" uid="uid://cwi56bd8tqldu" path="res://Scripts/reactor.gd" id="1_225tm"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ph7le"]
+radius = 55.0
+
+[node name="Reactor" type="Node2D" unique_id=259380307]
+script = ExtResource("1_225tm")
+
+[node name="Platform" type="Polygon2D" parent="." unique_id=1343362518]
+
+[node name="Core" type="Polygon2D" parent="." unique_id=454872166]
+
+[node name="Collision" type="StaticBody2D" parent="." unique_id=1075490335]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Collision" unique_id=1070686650]
+shape = SubResource("CircleShape2D_ph7le")
