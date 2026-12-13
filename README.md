@@ -7,9 +7,9 @@ The reactor is operating at its maximum limit. Nobody seems to care, so you've v
 How **LONG** can you keep the reactor running???
 
 ## Controls
-WASD = Move
-F = Interact
-There will be mini games in each station with instruction.
+- WASD = Move
+- F = Interact
+- There will be mini games in each station with instruction.
 
 Also... PLAY **OVERLOAD!** IN YOUR BROWSER ON [the game itch page](https://kenziejv2.itch.io/overload) 
 
